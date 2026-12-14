@@ -1,2 +1,2 @@
 # cp-solutions
-solutions to the cp problems I solve 
+Solutions to the cp problems I solve 
